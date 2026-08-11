@@ -1,0 +1,18 @@
+{
+  "name": "brandacorretora",
+  "displayName": "Brandacorretora Insurtech Skills",
+  "version": "1.0.0",
+  "description": "Plugin de automação de corretagem e requisitos ERP para Brandacorretora.com.br",
+  "skills": [
+    {
+      "name": "resumo-apolice",
+      "description": "Gera um resumo claro e profissional de apólice/proposta para o cliente em linguagem simples.",
+      "path": "../skills/resumo-apolice/SKILL.md"
+    },
+    {
+      "name": "requisito-erp",
+      "description": "Converte processos manuais da corretora em especificações técnicas BDD/User Story para o desenvolvedor.",
+      "path": "../skills/requisito-erp/SKILL.md"
+    }
+  ]
+}
